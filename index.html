@@ -1,0 +1,619 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>MDF Furniture Catalog</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #111111;
+    --muted: #666666;
+    --card: #f8f8f8;
+    --border: #e5e5e5;
+    --brand: #0e7a6d;
+  }
+  body { margin:0; background:var(--bg); color:var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+  .navbar { position: sticky; top: 0; background: rgba(255,255,255,0.9); backdrop-filter: blur(8px); border-bottom:1px solid var(--border); z-index: 50; }
+  .nav-inner { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 24px; }
+  .brand { font-weight:700; letter-spacing:0.3px; }
+  .menu a { margin: 0 8px; text-decoration:none; color:var(--text); font-size:14px; }
+  .menu a:hover { color: var(--brand); }
+
+  header.hero { text-align:center; padding: 48px 16px 24px; }
+  header.hero h1 { font-size: 40px; margin: 0 0 8px; }
+  header.hero p { color: var(--muted); margin: 0; }
+
+  .section { padding: 32px 0; }
+  .section h2 { font-size: 28px; margin: 0 0 16px; }
+  .grid { display:grid; grid-template-columns: repeat(3, 1fr); gap:16px; }
+  @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+
+  .card { background: #fff; border: 1px solid var(--border); border-radius: 12px; overflow:hidden; display:flex; flex-direction:column; }
+  .card img { width:100%; height: 200px; object-fit: cover; display:block; }
+  .card-body { padding: 12px; }
+  .card h3 { margin: 0 0 8px; font-size: 18px; }
+  .price { margin: 0 0 6px; color: var(--brand); }
+  .desc { margin: 0; color: var(--muted); font-size: 14px; }
+  .backtotop { display:inline-block; margin-top:16px; font-size:14px; text-decoration:none; color:var(--brand); }
+
+  footer { border-top:1px solid var(--border); padding:24px 0; text-align:center; color:var(--muted); }
+  .contact { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  .contact span { display:inline-block; padding:6px 10px; border:1px solid var(--border); border-radius:999px; background:#fff; color:#333; }
+</style>
+</head>
+<body>
+  <div id="top" class="navbar">
+    <div class="nav-inner">
+      <div class="brand">Your Wood Brand</div>
+      <nav class="menu">
+        <a href="#beds">Bed Frames</a>
+        <a href="#wardrobes">Wardrobes</a>
+        <a href="#sidetables">Side Tables</a>
+        <a href="#kitchens">Kitchens</a>
+        <a href="#coffeetv">Coffee Tables & TV Units</a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="container">
+    <header class="hero">
+      <h1>MDF Furniture Catalog</h1>
+      <p>Custom MDF & Wood Furniture — Morocco</p>
+    </header>
+
+    
+    <section id="beds" class="section">
+      <h2>🛏 MDF Bed Frames</h2>
+      <div class="grid">
+        
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?bed,bedroom,modern&sig=1" alt="Minimalist MDF Bed">
+      <div class="card-body">
+        <h3>Minimalist MDF Bed</h3>
+        <p class="price"><strong>5500 MAD</strong></p>
+        <p class="desc">Queen size, matte finish</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?bed,bedroom,modern&sig=2" alt="Storage Platform Bed">
+      <div class="card-body">
+        <h3>Storage Platform Bed</h3>
+        <p class="price"><strong>6200 MAD</strong></p>
+        <p class="desc">Under-bed drawers, oak laminate</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?bed,bedroom,modern&sig=3" alt="Headboard with Shelves">
+      <div class="card-body">
+        <h3>Headboard with Shelves</h3>
+        <p class="price"><strong>6800 MAD</strong></p>
+        <p class="desc">Built-in storage, white MDF</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?bed,bedroom,modern&sig=4" alt="Floating Platform Bed">
+      <div class="card-body">
+        <h3>Floating Platform Bed</h3>
+        <p class="price"><strong>5900 MAD</strong></p>
+        <p class="desc">Hidden legs look, clean lines</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?bed,bedroom,modern&sig=5" alt="Panel MDF Bed">
+      <div class="card-body">
+        <h3>Panel MDF Bed</h3>
+        <p class="price"><strong>5600 MAD</strong></p>
+        <p class="desc">Panel design, easy assembly</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?bed,bedroom,modern&sig=6" alt="Scandinavian MDF Bed">
+      <div class="card-body">
+        <h3>Scandinavian MDF Bed</h3>
+        <p class="price"><strong>6000 MAD</strong></p>
+        <p class="desc">Light wood effect laminate</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?bed,bedroom,modern&sig=7" alt="Two-Tone MDF Bed">
+      <div class="card-body">
+        <h3>Two-Tone MDF Bed</h3>
+        <p class="price"><strong>6100 MAD</strong></p>
+        <p class="desc">Dark + light MDF combo</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?bed,bedroom,modern&sig=8" alt="High Headboard Bed">
+      <div class="card-body">
+        <h3>High Headboard Bed</h3>
+        <p class="price"><strong>6400 MAD</strong></p>
+        <p class="desc">Statement headboard, custom sizes</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?bed,bedroom,modern&sig=9" alt="Low Profile MDF Bed">
+      <div class="card-body">
+        <h3>Low Profile MDF Bed</h3>
+        <p class="price"><strong>5200 MAD</strong></p>
+        <p class="desc">Low height, minimal look</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?bed,bedroom,modern&sig=10" alt="Classic MDF Bed">
+      <div class="card-body">
+        <h3>Classic MDF Bed</h3>
+        <p class="price"><strong>5300 MAD</strong></p>
+        <p class="desc">Timeless design, durable</p>
+      </div>
+    </div>
+    
+      </div>
+      <a href="#top" class="backtotop">↑ Back to top</a>
+    </section>
+    
+    
+    <section id="wardrobes" class="section">
+      <h2>🚪 MDF Wardrobes & Dressings</h2>
+      <div class="grid">
+        
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?wardrobe,closet,interior&sig=1" alt="Sliding Door Wardrobe">
+      <div class="card-body">
+        <h3>Sliding Door Wardrobe</h3>
+        <p class="price"><strong>7800 MAD</strong></p>
+        <p class="desc">MDF + mirror panels</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?wardrobe,closet,interior&sig=2" alt="3-Door Wardrobe">
+      <div class="card-body">
+        <h3>3-Door Wardrobe</h3>
+        <p class="price"><strong>7200 MAD</strong></p>
+        <p class="desc">MDF carcass, sleek handles</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?wardrobe,closet,interior&sig=3" alt="Walk-In Dressing">
+      <div class="card-body">
+        <h3>Walk-In Dressing</h3>
+        <p class="price"><strong>12000 MAD</strong></p>
+        <p class="desc">Custom modules for rooms</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?wardrobe,closet,interior&sig=4" alt="Mirror Wardrobe">
+      <div class="card-body">
+        <h3>Mirror Wardrobe</h3>
+        <p class="price"><strong>8600 MAD</strong></p>
+        <p class="desc">Full-height mirror fronts</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?wardrobe,closet,interior&sig=5" alt="Corner Wardrobe">
+      <div class="card-body">
+        <h3>Corner Wardrobe</h3>
+        <p class="price"><strong>9400 MAD</strong></p>
+        <p class="desc">Fits room corners perfectly</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?wardrobe,closet,interior&sig=6" alt="Open Closet System">
+      <div class="card-body">
+        <h3>Open Closet System</h3>
+        <p class="price"><strong>9900 MAD</strong></p>
+        <p class="desc">Open shelves + hanging</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?wardrobe,closet,interior&sig=7" alt="Compact Wardrobe">
+      <div class="card-body">
+        <h3>Compact Wardrobe</h3>
+        <p class="price"><strong>6800 MAD</strong></p>
+        <p class="desc">Small rooms, big storage</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?wardrobe,closet,interior&sig=8" alt="Matte Black Wardrobe">
+      <div class="card-body">
+        <h3>Matte Black Wardrobe</h3>
+        <p class="price"><strong>9200 MAD</strong></p>
+        <p class="desc">Matte lacquer fronts</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?wardrobe,closet,interior&sig=9" alt="White Gloss Wardrobe">
+      <div class="card-body">
+        <h3>White Gloss Wardrobe</h3>
+        <p class="price"><strong>8800 MAD</strong></p>
+        <p class="desc">High gloss laminated MDF</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?wardrobe,closet,interior&sig=10" alt="Oak-Look Wardrobe">
+      <div class="card-body">
+        <h3>Oak-Look Wardrobe</h3>
+        <p class="price"><strong>8300 MAD</strong></p>
+        <p class="desc">Oak laminate finish</p>
+      </div>
+    </div>
+    
+      </div>
+      <a href="#top" class="backtotop">↑ Back to top</a>
+    </section>
+    
+    
+    <section id="sidetables" class="section">
+      <h2>🪑 MDF Side Tables</h2>
+      <div class="grid">
+        
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?side-table,nightstand,wood&sig=1" alt="Modern Nightstand">
+      <div class="card-body">
+        <h3>Modern Nightstand</h3>
+        <p class="price"><strong>1200 MAD</strong></p>
+        <p class="desc">Compact, white finish</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?side-table,nightstand,wood&sig=2" alt="Round MDF Side Table">
+      <div class="card-body">
+        <h3>Round MDF Side Table</h3>
+        <p class="price"><strong>1400 MAD</strong></p>
+        <p class="desc">Walnut-look top, MDF base</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?side-table,nightstand,wood&sig=3" alt="Drawer Nightstand">
+      <div class="card-body">
+        <h3>Drawer Nightstand</h3>
+        <p class="price"><strong>1500 MAD</strong></p>
+        <p class="desc">Soft-close drawer</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?side-table,nightstand,wood&sig=4" alt="Box Side Table">
+      <div class="card-body">
+        <h3>Box Side Table</h3>
+        <p class="price"><strong>1100 MAD</strong></p>
+        <p class="desc">Minimal cube design</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?side-table,nightstand,wood&sig=5" alt="Slim Bedside Table">
+      <div class="card-body">
+        <h3>Slim Bedside Table</h3>
+        <p class="price"><strong>1000 MAD</strong></p>
+        <p class="desc">Narrow, perfect for small rooms</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?side-table,nightstand,wood&sig=6" alt="Open Shelf Nightstand">
+      <div class="card-body">
+        <h3>Open Shelf Nightstand</h3>
+        <p class="price"><strong>1100 MAD</strong></p>
+        <p class="desc">Open shelf for books</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?side-table,nightstand,wood&sig=7" alt="Two-Drawer Table">
+      <div class="card-body">
+        <h3>Two-Drawer Table</h3>
+        <p class="price"><strong>1600 MAD</strong></p>
+        <p class="desc">Roomy storage drawers</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?side-table,nightstand,wood&sig=8" alt="Floating Nightstand">
+      <div class="card-body">
+        <h3>Floating Nightstand</h3>
+        <p class="price"><strong>1300 MAD</strong></p>
+        <p class="desc">Wall-mounted, saves space</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?side-table,nightstand,wood&sig=9" alt="Scandi Side Table">
+      <div class="card-body">
+        <h3>Scandi Side Table</h3>
+        <p class="price"><strong>1400 MAD</strong></p>
+        <p class="desc">Light wood-look finish</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?side-table,nightstand,wood&sig=10" alt="Cube Side Table">
+      <div class="card-body">
+        <h3>Cube Side Table</h3>
+        <p class="price"><strong>1200 MAD</strong></p>
+        <p class="desc">Sturdy cube form</p>
+      </div>
+    </div>
+    
+      </div>
+      <a href="#top" class="backtotop">↑ Back to top</a>
+    </section>
+    
+    
+    <section id="kitchens" class="section">
+      <h2>🍽 MDF Kitchens</h2>
+      <div class="grid">
+        
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?kitchen,cabinets,modern&sig=1" alt="Modular MDF Kitchen">
+      <div class="card-body">
+        <h3>Modular MDF Kitchen</h3>
+        <p class="price"><strong>15000 MAD</strong></p>
+        <p class="desc">Customizable modules</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?kitchen,cabinets,modern&sig=2" alt="Matte White Kitchen">
+      <div class="card-body">
+        <h3>Matte White Kitchen</h3>
+        <p class="price"><strong>18500 MAD</strong></p>
+        <p class="desc">Durable matte paint finish</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?kitchen,cabinets,modern&sig=3" alt="Two-Tone Kitchen">
+      <div class="card-body">
+        <h3>Two-Tone Kitchen</h3>
+        <p class="price"><strong>21000 MAD</strong></p>
+        <p class="desc">Dark + light laminate</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?kitchen,cabinets,modern&sig=4" alt="Handleless Kitchen">
+      <div class="card-body">
+        <h3>Handleless Kitchen</h3>
+        <p class="price"><strong>23000 MAD</strong></p>
+        <p class="desc">Push-to-open doors</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?kitchen,cabinets,modern&sig=5" alt="Small Space Kitchen">
+      <div class="card-body">
+        <h3>Small Space Kitchen</h3>
+        <p class="price"><strong>16000 MAD</strong></p>
+        <p class="desc">Compact design, full function</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?kitchen,cabinets,modern&sig=6" alt="U-Shaped Kitchen">
+      <div class="card-body">
+        <h3>U-Shaped Kitchen</h3>
+        <p class="price"><strong>24000 MAD</strong></p>
+        <p class="desc">Efficient workflow layout</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?kitchen,cabinets,modern&sig=7" alt="L-Shaped Kitchen">
+      <div class="card-body">
+        <h3>L-Shaped Kitchen</h3>
+        <p class="price"><strong>22000 MAD</strong></p>
+        <p class="desc">Corner optimization</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?kitchen,cabinets,modern&sig=8" alt="Island Kitchen">
+      <div class="card-body">
+        <h3>Island Kitchen</h3>
+        <p class="price"><strong>26000 MAD</strong></p>
+        <p class="desc">Central island workspace</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?kitchen,cabinets,modern&sig=9" alt="Tall Pantry Units">
+      <div class="card-body">
+        <h3>Tall Pantry Units</h3>
+        <p class="price"><strong>19500 MAD</strong></p>
+        <p class="desc">Floor-to-ceiling storage</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?kitchen,cabinets,modern&sig=10" alt="Glossy MDF Kitchen">
+      <div class="card-body">
+        <h3>Glossy MDF Kitchen</h3>
+        <p class="price"><strong>20500 MAD</strong></p>
+        <p class="desc">High-gloss reflective fronts</p>
+      </div>
+    </div>
+    
+      </div>
+      <a href="#top" class="backtotop">↑ Back to top</a>
+    </section>
+    
+    
+    <section id="coffeetv" class="section">
+      <h2>☕ MDF Coffee Tables & TV Units</h2>
+      <div class="grid">
+        
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?coffee-table,tv-unit,furniture&sig=1" alt="Low Coffee Table">
+      <div class="card-body">
+        <h3>Low Coffee Table</h3>
+        <p class="price"><strong>2000 MAD</strong></p>
+        <p class="desc">Square MDF with veneer</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?coffee-table,tv-unit,furniture&sig=2" alt="Rectangular Coffee Table">
+      <div class="card-body">
+        <h3>Rectangular Coffee Table</h3>
+        <p class="price"><strong>2200 MAD</strong></p>
+        <p class="desc">Clean lines, oak look</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?coffee-table,tv-unit,furniture&sig=3" alt="Round MDF Coffee Table">
+      <div class="card-body">
+        <h3>Round MDF Coffee Table</h3>
+        <p class="price"><strong>2100 MAD</strong></p>
+        <p class="desc">Smooth edges, stable</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?coffee-table,tv-unit,furniture&sig=4" alt="Storage Coffee Table">
+      <div class="card-body">
+        <h3>Storage Coffee Table</h3>
+        <p class="price"><strong>2400 MAD</strong></p>
+        <p class="desc">Hidden storage compartment</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?coffee-table,tv-unit,furniture&sig=5" alt="Nesting Coffee Tables">
+      <div class="card-body">
+        <h3>Nesting Coffee Tables</h3>
+        <p class="price"><strong>2500 MAD</strong></p>
+        <p class="desc">Set of two, space-saving</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?coffee-table,tv-unit,furniture&sig=6" alt="Floating TV Unit">
+      <div class="card-body">
+        <h3>Floating TV Unit</h3>
+        <p class="price"><strong>3800 MAD</strong></p>
+        <p class="desc">Wall-mounted, cable hide</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?coffee-table,tv-unit,furniture&sig=7" alt="TV Unit with Shelves">
+      <div class="card-body">
+        <h3>TV Unit with Shelves</h3>
+        <p class="price"><strong>4200 MAD</strong></p>
+        <p class="desc">Open + closed storage</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?coffee-table,tv-unit,furniture&sig=8" alt="Minimal TV Console">
+      <div class="card-body">
+        <h3>Minimal TV Console</h3>
+        <p class="price"><strong>3600 MAD</strong></p>
+        <p class="desc">Simple, modern design</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?coffee-table,tv-unit,furniture&sig=9" alt="Wall Panel + TV Unit">
+      <div class="card-body">
+        <h3>Wall Panel + TV Unit</h3>
+        <p class="price"><strong>4800 MAD</strong></p>
+        <p class="desc">Decor wall + TV console</p>
+      </div>
+    </div>
+    
+
+    <div class="card">
+      <img src="https://source.unsplash.com/600x450/?coffee-table,tv-unit,furniture&sig=10" alt="Compact TV Stand">
+      <div class="card-body">
+        <h3>Compact TV Stand</h3>
+        <p class="price"><strong>3200 MAD</strong></p>
+        <p class="desc">Small spaces, smart storage</p>
+      </div>
+    </div>
+    
+      </div>
+      <a href="#top" class="backtotop">↑ Back to top</a>
+    </section>
+    
+
+    <footer>
+      <div class="contact">
+        <span>WhatsApp: +212 6 XX XX XX XX</span>
+        <span>Email: youremail@gmail.com</span>
+        <span>Instagram: @yourwoodbrand</span>
+      </div>
+      <p style="margin-top:8px;">Prices shown are indicative in MAD. Custom sizes & finishes available.</p>
+    </footer>
+  </div>
+</body>
+</html>
